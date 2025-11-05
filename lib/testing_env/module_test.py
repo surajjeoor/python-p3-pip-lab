@@ -1,7 +1,7 @@
-from versions import (
+from lib.versions import (
     python_version,
     requests_version,
-    pytest_version
+    pytest_version,
 )
 
 def test_python_version():
