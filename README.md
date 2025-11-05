@@ -43,6 +43,10 @@ specific versions of Python and libraries.
 Run `pipenv shell` to enter the virtual environment. Then run
 `pytest lib/testing_env` to run your tests.
 
+- Another way of creating the environment is using python virtual environment(note: it works when you have the python version already mentioned )
+- First, run the commend `python -m venv any_name`
+- Second, there is the file called requirements.txt which can be run by the following command: `pip install -r requirements.txt` (By the way, you can create your own text file where you can mention the required libraries).
+
 Once all of your tests are passing, commit and push your work using `git` to
 submit.
 
